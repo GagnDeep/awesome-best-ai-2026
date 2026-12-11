@@ -236,6 +236,19 @@ This repository only includes tools that resolve to a `github.com` project URL. 
 
 ---
 
+#### [Orkas](https://github.com/Orkas-AI/Orkas)
+> **Description:** Orkas is an MIT-licensed, local-first AI desktop workspace for macOS and Windows. Its Commander coordinates specialist agents to turn project files and a brief into reviewable research or deliverables. Users can configure a supported model provider; model use or optional services may carry charges.
+
+- **GitHub:** [github.com/Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas)
+- **Stars:** 7724
+- **Language:** JavaScript
+- **License:** MIT
+- **Last commit:** 2026-12-11
+- **Category:** workflows, desktop, agents
+- **Best for:** project-based desktop work with specialist agents
+
+---
+
 #### [ottomator-agents](https://github.com/coleam00/ottomator-agents)
 > **Description:** Ottomator Agents is a Python project under the MIT License focused on agent workflows and examples that help users assemble useful AI automations faster. In the supplied GitHub research it has meaningful adoption and reads as a practical repository rather than a purely experimental snippet collection. It is most useful for builders who want ready-made patterns for tool use, chaining, and agent-style execution. The repository is included here because open source AI in 2026 increasingly means reusable agent systems rather than only standalone applications.
 
